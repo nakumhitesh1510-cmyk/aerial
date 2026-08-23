@@ -1,0 +1,139 @@
+payload_mass_g: null
+
+components:
+  - name: Raspberry Pi 5
+    model: 8GB
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: GPIO/USB/PCIe
+    role: Companion computer
+    spec_source: UNKNOWN
+
+  - name: Raspberry Pi 5 Active Cooler
+    model: Active Cooler
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: GPIO/power
+    role: Thermal management
+    spec_source: UNKNOWN
+
+  - name: SanDisk Extreme microSDXC
+    model: 128GB
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: microSD
+    role: Storage/logging
+    spec_source: UNKNOWN
+
+  - name: Flight Controller
+    model: Holybro Kakute H7 V2
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: MAVLink/UART/SBUS/DShot
+    role: Low-level flight control, attitude stabilization, rate control, motor command, low-level failsafe
+    spec_source: UNKNOWN
+
+  - name: ESC
+    model: Holybro Tekko32 F4 4-in-1
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: DShot
+    role: Motor commutation
+    spec_source: UNKNOWN
+
+  - name: Motor
+    model: HGLRC Aeolus 1404 3600KV
+    quantity: 4
+    weight_g: null
+    power_w: null
+    interface: 3-phase
+    role: Propulsion
+    spec_source: UNKNOWN
+
+  - name: Propeller
+    model: Orange HD 4032 Windancer PC 3-blade
+    quantity: 4   # 2 CW + 2 CCW
+    weight_g: null
+    power_w: null
+    interface: Motor mount
+    role: Propulsion
+    spec_source: UNKNOWN
+
+  - name: Battery
+    model: Bonka 14.8 V 1800 mAh 35C 4S LiPo
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: XT30/XT60/FC power
+    role: Energy storage
+    spec_source: UNKNOWN
+
+  - name: Camera
+    model: Raspberry Pi Camera Module 3 NoIR Wide
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: CSI
+    role: Perception/mine/human/gesture/obstacle detection
+    spec_source: UNKNOWN
+
+  - name: Lidar rangefinder
+    model: Benewake TF-Luna
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: UART/I2C
+    role: Downward/forward range
+    spec_source: UNKNOWN
+
+  - name: ToF imager
+    model: SmartElex VL53L5CX
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: I2C
+    role: Short-range depth/obstacle sensing
+    spec_source: UNKNOWN
+
+  - name: Optical flow sensor
+    model: Holybro PMW3901
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: UART/SPI
+    role: GPS-denied velocity/position aiding
+    spec_source: UNKNOWN
+
+  - name: Magnetometer
+    model: SmartElex MMC5983MA
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: I2C
+    role: Heading/yaw aiding
+    spec_source: UNKNOWN
+
+  - name: RC receiver
+    model: FlySky FS-iA6B
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: IBus/SBUS to FC only
+    role: Emergency/termination interface only. Not used for normal autonomous control.
+    spec_source: UNKNOWN
+    normal_autonomous_control: false
+    kill_switch_only: true
+
+  - name: UBEC
+    model: 5V 5A UBEC
+    quantity: 1
+    weight_g: null
+    power_w: null
+    interface: Power rail
+    role: 5V supply
+    spec_source: UNKNOWN

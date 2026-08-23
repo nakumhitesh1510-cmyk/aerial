@@ -1,0 +1,96 @@
+simulation:
+  dt: 0.05
+  duration_s: 120.0
+  time_scale: 1.0
+  seed: 20250617
+  headless: true
+field:
+  length_m: 60.0
+  width_m: 15.0
+  start_zone_length_m: 5.0
+  exit_zone_length_m: 5.0
+mines:
+  count: 12
+  surface_fraction: 0.75
+  radius_min_m: 0.08
+  radius_max_m: 0.2
+  buried_depth_min_mm: 30.0
+  buried_depth_max_mm: 50.0
+  cue_visible: true
+obstacles:
+  tree_count: 6
+  pole_count: 6
+  unexpected_count: 3
+  false_positive_count: 8
+environment:
+  lighting_variable: true
+  wind_mps_max: 1.5
+camera:
+  fps: 10
+  fov_deg: 62.0
+  resolution:
+  - 640
+  - 480
+  mine_detection_probability: 0.85
+  buried_cue_probability: 0.7
+  false_positive_rate: 0.02
+perception:
+  min_confidence: 0.55
+yolo:
+  enabled: false
+  model: models/mines.pt
+  inference_hz_max: 5.0
+rates:
+  state_hz: 20.0
+  flow_hz: 10.0
+  range_hz: 10.0
+  camera_hz: 5.0
+  yolo_hz: 5.0
+  mapping_hz: 2.0
+  comms_hz: 2.0
+  visualization_hz: 1.0
+comms:
+  packet_loss: 0.05
+  latency_ms_mean: 25.0
+  latency_ms_jitter: 15.0
+  bandwidth_kbps: 250.0
+  heartbeat_s: 0.5
+  timeout_s: 2.0
+  max_stale_s: 1.0
+  dropout_probability_per_step: 0.0005
+formation:
+  altitude_m: 6.096
+  separation_m: 2.5
+  hold_s: 5.0
+mission:
+  max_time_s: 100.0
+  mine_clearance_m: 1.0
+  land_battery_pct: 20.0
+  scout_duration_s: 20.0
+  human_track_s: 3.0
+  sync_interval_s: 2.0
+  map_interval_s: 1.0
+localization:
+  initial_xy_uncertainty_m: 0.25
+  initial_z_uncertainty_m: 0.2
+mapping:
+  resolution_m: 0.25
+drone:
+  max_speed_mps: 3.0
+  max_climb_mps: 1.2
+  kp_vel: 2.0
+mass:
+  dynamics_fallback_g: 650.0
+power:
+  fallback_hover_w: 85.0
+  fallback_avionics_w: 18.0
+  use_hardware_power_if_known: true
+drones:
+  ids:
+  - DRONE_1
+  - DRONE_2
+  - DRONE_3
+logging:
+  directory: logs
+dashboard:
+  vis_hz: 2.0

@@ -1,0 +1,13 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+PyYAML>=6.0
+psutil>=5.9
+shapely>=2.0
+networkx>=3.2
+pytest>=8.0
+
+# Optional CV/AI dependencies.
+# Part 1 does not require them.
+# opencv-python>=4.9
+# ultralytics>=8.2
